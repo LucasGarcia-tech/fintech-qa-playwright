@@ -1,0 +1,26 @@
+{
+  "name": "fintech-qa-playwright",
+  "version": "1.0.0",
+  "description": "Test automation portfolio: Playwright UI + API tests for a checkout flow and a payments API, with k6 load tests and CI on GitHub Actions.",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=ui-chromium",
+    "test:smoke": "playwright test --grep @smoke",
+    "typecheck": "tsc --noEmit",
+    "api:start": "node api/server.mjs",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "Lucas Garcia",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
